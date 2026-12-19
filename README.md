@@ -68,6 +68,12 @@ Add the complete network architecture here.
 - We introduce a Deep Error-Aware Iterative Optimization Network (EIONet), which iteratively reduces reconstruction errors to reconstruct images with both high spatial resolution and high spectral quality. Specifically, we design a Hierarchical Error-Aware Cube Updating Mechanism (HECUM) that dynamically partitions image regions based on their reconstruction difficulty during iterations. By prioritizing the enhancement of feature representation in high-difficulty areas, HECUM effectively suppresses the accumulation and propagation of errors.
 - We employ a Physics-Based Spectral Degradation Modeling approach, constructing a spectral response function with well-defined physical meaning to accurately model the degradation process from the target domain to the observation domain.
 
+## Contact
+
+For further information about this work, please contact us:
+
+**Phone:** +86 177 1664 6950
+
 ## Citation
 
 If this work is useful for your research, please cite:
